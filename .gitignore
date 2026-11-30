@@ -1,0 +1,8 @@
+.venv/
+.pio/
+.vscode/
+__pycache__/
+*.pyc
+.pytest_cache/
+shots/
+bridge/config.local.toml
